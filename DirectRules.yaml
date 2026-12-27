@@ -10,7 +10,6 @@ payload:
   - DOMAIN-KEYWORD,sportsteam
   - DOMAIN-KEYWORD,ninose
   - DOMAIN-KEYWORD,fengshows
-  - DOMAIN-KEYWORD,115
   - DOMAIN-SUFFIX,synology.cn
   - DOMAIN-SUFFIX,galaxyappstore.com
   - DOMAIN-SUFFIX,samsungcloud.com
@@ -18,4 +17,3 @@ payload:
   - DOMAIN-SUFFIX,appstorrent.ru
   - DOMAIN-SUFFIX,linkcube.dev
   - DOMAIN-SUFFIX,fenfir.com
-  - DOMAIN-SUFFIX,bigapple96.com
